@@ -1,0 +1,17 @@
+{
+  "name": "twitch-edge-tts",
+  "version": "0.1.0",
+  "description": "Twitch edge-tts",
+  "license": "MIT",
+  "author": "Ku6epXBOCTuK",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "edge-tts-universal": "^1.4.0",
+    "tmi.js": "^1.8.5"
+  }
+}
